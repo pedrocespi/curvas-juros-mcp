@@ -1,0 +1,39 @@
+{
+  "asof": "2026-05-31",
+  "base_currency": "BRL",
+  "positions": [
+    {
+      "ticker": "ATAI",
+      "name": "ATAI Life Sciences",
+      "class": "equity",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "quantity": 793.49622997,
+      "avg_price": 4.40,
+      "thesis_ref": "psicodelicos",
+      "liquid": true
+    },
+    {
+      "ticker": "CMPS",
+      "name": "Compass Pathways",
+      "class": "equity",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "quantity": 547.10177567,
+      "avg_price": 5.49,
+      "thesis_ref": "psicodelicos",
+      "liquid": true
+    },
+    {
+      "ticker": "DM3",
+      "name": "DM3 (private)",
+      "class": "private",
+      "instrument": "SAFE/MISTO",
+      "currency": "BRL",
+      "cost": 50000,
+      "thesis_ref": "psicodelicos",
+      "liquid": false,
+      "mark": "cost"
+    }
+  ]
+}

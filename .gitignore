@@ -3,3 +3,14 @@ dist/
 .env
 *.log
 gh
+
+# Portfolio data cache (não versionar preços e macro)
+portfolio/data/prices/
+portfolio/data/macro/
+portfolio/data/snapshots/
+portfolio/data/risk_metrics.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
